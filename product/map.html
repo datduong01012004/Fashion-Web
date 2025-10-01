@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/map.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>HELIOS DARKIN</h1>
+        </div>
+        <div id="mySidenav" class="sidenav">
+            <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+            <a href="#">Gifts</a>
+            <a href="#">New</a>
+            <a href="#">Bags</a>
+            <a href="#">Women</a>
+            <a href="">Men</a>
+            <a href="">Service</a>
+            <a href="">Account</a>
+          </div>
+          <div class="menu">
+          <span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776; Menu</span>
+        </div>
+          <script>
+          function openNav() {
+            document.getElementById("mySidenav").style.width = "250px";
+          }
+          
+          function closeNav() {
+            document.getElementById("mySidenav").style.width = "0";
+          }
+          </script>
+    </header>
+    <main>
+        <section>
+            <div class="div1">
+                <h1>DIOR Quảng Trường Công Đoàn Hồ Chí Minh </h1><span><p>Cửa hàng Dior</p></span>
+                <a href="https://maps.app.goo.gl/8CGWGFbodkdwS5qZ7">171 Đồng Khởi, Quận 1 L1-06C, Tầng 1, Quảng trường Union Thành phố Hồ Chí Minh</a>
+                <hr>
+                <p>+842839369560</p>
+                <hr>
+                <div class="mota2">
+                    <button class="accordion">Mở ngay - Đóng cửa lúc 22:00</button>
+                    <div class="panel">
+                        <ol class="ol1">
+                            <p>Thứ hai <span>09:00 - 22:00</span></p>
+                            <p>Thứ ba  <span>09:00 - 22:00</span></p>
+                            <p>Thứ tư  <span>09:00 - 22:00</span></p>
+                            <p>Thứ năm <span>09:00 - 22:00</span></p>
+                            <p>Thứ sáu <span>09:00 - 22:00</span></p>
+                            <p>Thứ bảy <span>09:00 - 22:00</span></p>
+                            <p>Chủ nhật<span>09:00 - 22:00</span></p>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+            <script>
+                var acc = document.getElementsByClassName("accordion");
+                var i;
+                
+                for (i = 0; i < acc.length; i++) {
+                  acc[i].addEventListener("click", function() {
+                    this.classList.toggle("active");
+                    var panel = this.nextElementSibling;
+                    if (panel.style.maxHeight) {
+                      panel.style.maxHeight = null;
+                    } else {
+                      panel.style.maxHeight = panel.scrollHeight + "px";
+                    } 
+                  });
+                }
+            </script>
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125421.09790208453!2d106.5528946972656!3d10.779930000000006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f47b63aabb3%3A0x4e589aca61ce961e!2sDIOR%20Ho%20Chi%20Minh%20Union%20Square!5e0!3m2!1svi!2s!4v1695540814545!5m2!1svi!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+    </main>
+    <hr />
+    <footer>
+        <div class="flex-container">
+            <div class="footer_item1">
+                <p  class="footer_item_p">HỖ TRỢ</p>
+                <ul>
+                    <li><p>Quý khách có thể liên hệ với chúng tôi qua <br> Hotline <a href="">+84 2838614107</a>,<a href="">Email</a>,hoặc <a href="">các <br> phương thức liên lạc khác</a></p></li>
+                    <li><a href="https://vn.louisvuitton.com/vie-vn/faq" class="footer_item_a">Câu hỏi thường gặp</a></li>
+                    <li><a href=""  class="footer_item_a">Chăm sóc sản phẩm</a></li>
+                    <li><a href="https://maps.app.goo.gl/8CGWGFbodkdwS5qZ7"  class="footer_item_a">Cửa hàng</a></li>
+                </ul>
+            </div>
+            <div class="footer_item">  
+                <p class="footer_item_p">DỊCH VỤ</p>
+                <ul>
+                    <li><a href=""  class="footer_item_a">Dịch vụ bảo dưỡng</a></li>
+                    <li><a href=""  class="footer_item_a">Dịch vụ cá nhân hóa</a></li>
+                    <li><a href=""  class="footer_item_a">Nghệ thuật tặng quà</a></li>
+                    <li><a href=""  class="footer_item_a">Tải ứng dụng của chúng tôi</a></li>
+                </ul>
+            </div>
+            <div class="footer_item" >
+                <p  class="footer_item_p">VỀ HELIOS DARKIN</p>
+                <ul>
+                    <li><a href=""  class="footer_item_a">Nghệ thuật & Văn hóa</a></li>
+                    <li><a href=""  class="footer_item_a">La Maison</a></li>
+                    <li><a href=""  class="footer_item_a">Phát triển bền vững</a></li>
+                    <li><a href=""  class="footer_item_a">Tin mới nhất</a></li>
+                    <li><a href=""  class="footer_item_a">Nghề nghiệp</a></li>
+                    <li><a href=""  class="footer_item_a">Foundation HELIOS DARKIN</a></li>
+                    <li><a href=""  class="footer_item_a">Buổi trình diễn thời trang</a></li>
+                </ul>
+            </div>
+            <div class="footer_item2" >
+                <p  class="footer_item_p">KẾT NỐI VỚI CHÚNG TÔI</p>
+                <ul>
+                    <li><p><a href="">Đăng kí</a> để thông tin mới nhất về bộ <br> sưu tập, chiến dịch và video.</p></li>
+                    <li><a href=""  class="footer_item_a">Theo dõi chúng tôi</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr/>
+        <div class="footer_end">
+            <div class="footer_be1">
+                <img src="../image/tải xuống.png" alt="">
+                <a href="https://maps.app.goo.gl/8CGWGFbodkdwS5qZ7">Việt Nam</a>
+            </div >
+            <div class="footer_be2">
+                <p><strong>HELIOS DARKIN</strong></p>
+            </div>
+            <div class="footer_be">
+                Sơ đồ trang web
+            </div>
+            <div class="footer_be3">
+                Pháp lí & Quyền riêng tư
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

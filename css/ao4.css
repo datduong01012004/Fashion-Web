@@ -1,0 +1,351 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+header .logo h1{
+    padding-top: 25px;
+    display: flex;
+    justify-content: center;
+  }
+  header{
+    height: 100px;
+    transition-duration: 0.4s;
+    cursor: pointer;
+  }
+  header{
+    background-color:black; 
+    color: white; 
+  }
+  header:hover{
+    background-color: white;
+    color: black;
+  }
+  .menu{
+    margin-top: -40px;
+    justify-content: center;
+    position: absolute;
+  }
+  .sidenav {
+    margin-top: -50px;
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    background-color: black;
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+  }
+  
+  .sidenav a {
+    padding: 28px 28px 28px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    color: white;
+    display: block;
+    transition: 0.3s;
+  }
+  
+  .sidenav a:hover {
+    color: gray;
+  }
+  .sidenav .closebtn {
+    position: absolute;
+    top: 0;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;
+  }
+  
+  @media screen and (max-height: 450px) {
+    .sidenav {padding-top: 15px;}
+    .sidenav a {font-size: 18px;}
+  }
+  main{
+    margin-top: 20px;
+  }
+  .product-top{
+    width: 90%;
+    height: 80%;
+    display: flex;
+  }
+  .product-top img{
+    width: 50%;
+    margin-left: 40px;
+  }
+  .hinhanh{
+    display: flexbox;
+    flex-wrap: nowrap;
+    margin: 15px;
+    width: 20%;
+    margin-left: 40px;
+  }
+  span{
+    width: 35%;
+    margin-left: 80px;
+    align-items: center;
+  }
+  .title h1{
+    margin: 20px;
+  }
+  .title p{
+    font-size: 15px;
+    margin: 20px;
+  }
+  .title div p{
+    text-align: center;
+    font-size: 25px;
+  }
+  .title button{
+    background-color: #fff;
+    height: 60px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    width: 100%;
+    border-radius: 40px;
+  }
+  .contact ul li {
+    list-style: none;
+    font-size: 18px;
+  }
+  .contact ul li a{
+    color: rgb(29, 27, 27);
+    
+  }
+  .title{
+    width: 125%;
+  }
+  .hinh video{
+    width: 96%;
+    margin-left: 40px;
+    margin-top: 20px;
+  }
+  .mota{
+    width: 125%;
+    height: 150%;
+  }
+  .mota hr{
+    width: 100%;
+  }
+  .mota1 button{
+    border-color:  white;
+    border: none;
+    width: 100%;
+    height: 50px;
+    padding-right: 390px;
+  }
+  .mota1{
+    background-color: rgb(238, 236, 236);
+  }
+  .mota ol {
+    list-style: inherit;
+    padding-left: 30px;
+    width: 105%;
+    margin: 10px;
+  }
+  .mota1 ol{
+    height: 70px;
+  }
+  .mota2 ol{
+    height: 57px;
+  }
+  .mota1 p{
+    padding-left: 17px;
+    padding: 20px;
+    width: 100%;
+  }
+  .mota2{
+    background-color: rgb(238, 236, 236);
+  }
+  .mota2 button{
+    width: 100%;
+    height: 50px;
+    border: none;
+    padding-right: 300px;
+  }
+  #hinh1{
+    margin-left: 26px;
+  }
+  #hinh3{
+    width: 60%;
+    height: 700px;
+    background-color: #f3f0f0;
+    z-index: 0;
+  }
+  #hinh {
+    width: 25%;
+    margin-left: 40px;
+    margin-bottom: 16px;
+  }
+  #hinh2{
+    width: 25%;
+    margin-bottom: 16px;
+    margin-left: 39px;
+  }
+  #hinh4{
+    margin-left: 26px;
+  }
+  .accordion {
+    background-color: #eee;
+    color: #444;
+    cursor: pointer;
+    padding: 18px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 15px;
+    transition: 0.4s;
+  }
+  
+  .active, .accordion:hover {
+    background-color: #ccc;
+  }
+  
+  .accordion:after {
+    content: '\002B';
+    color: #777;
+    font-weight: bold;
+    float: right;
+    margin-inline-end: -280px;
+    margin-left: 5px;
+  }
+  
+  .active:after {
+    content: "\2212";
+  }
+  .panel {
+    padding: 0 18px;
+    background-color: white;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-out;
+  }
+  .accordion1 {
+    background-color: #eee;
+    color: #444;
+    cursor: pointer;
+    padding: 18px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 15px;
+    transition: 0.4s;
+  }
+  .active, .accordion1:hover {
+    background-color: #ccc;
+  }
+  
+  .accordion1:after {
+    content: '\002B';
+    color: #777;
+    font-weight: bold;
+    float: right;
+    margin-inline-end: -370px;
+    margin-left: 5px;
+  }
+  
+  .active:after {
+    content: "\2212";
+  }
+
+  .panel1 {
+    padding: 0 18px;
+    background-color: white;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-out;
+  }
+  *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+  }
+  .flex-container{
+    display: flex;
+    width: 90%;
+    margin-left: 120px;
+  }
+  .footer_item{
+    width: 20%;
+    font-size: 17px;
+    margin-left: 30px;
+  }   
+  .footer_item1{
+    width: 27%;
+    font-size: 17px;
+  }
+  .footer_item ul li{
+    list-style: none;
+    margin: 20px;
+  }
+  .footer_item_p{
+    margin: 20px;
+    font-size: 13px;
+  }
+  .footer_item_a{
+    text-decoration: none;
+    color: black;
+  }
+  .footer_item1 ul li{
+    list-style: none;
+    margin: 20px;
+  }
+  .footer_item1 ul li a{
+    color: black;
+  }
+  .footer_item2 ul li{
+    list-style: none;
+    margin: 20px;
+  }
+  .footer_item2 ul li a{
+    color: black;
+  }
+  .footer_item2{
+    width: 30%;
+    font-size: 17px;
+    margin-left: 30px;
+  }
+  hr{
+    margin-bottom: 30px;
+    width: 100%;
+    margin-top: 30px;
+  }
+  .footer_end{
+    display: flex;
+    width: 90%;
+    margin-left: 140px;
+  }
+  .footer_be{
+    width: 10%;
+    margin-top: 30px;
+    font-size: 17px;
+  }
+  .footer_be1{
+    width: 30%;
+    margin-bottom: 10px;
+    font-size: 17px;
+  }
+  .footer_be1 img{
+    width: 5%;
+    margin-top: 30px;
+  }
+  .footer_be2{
+    width: 40%;
+  align-self: flex-end;
+  font-size: 30px;
+  margin-top: 120px;
+  margin-bottom: 35px;
+  margin-left: 50px;
+  }
+  .footer_be3{
+    width: 15%  ;
+    margin-top: 30px;
+    font-size: 17px;
+  }
+  .footer_be1 a{
+    text-align: center;
+    color: black;
+  }

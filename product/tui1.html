@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/tui1.css">
+</head>
+<header>
+    <div class="logo">
+        <h1>HELIOS DARKIN</h1>
+    </div>
+    <div id="mySidenav" class="sidenav">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <a href="#">Gifts</a>
+        <a href="#">New</a>
+        <a href="#">Bags</a>
+        <a href="#">Women</a>
+        <a href="">Men</a>
+        <a href="">Service</a>
+        <a href="">Account</a>
+      </div>
+      <div class="menu">
+      <span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776; Menu</span>
+    </div>
+      <script>
+      function openNav() {
+        document.getElementById("mySidenav").style.width = "250px";
+      }
+      
+      function closeNav() {
+        document.getElementById("mySidenav").style.width = "0";
+      }
+      </script>
+</header>
+<body>
+    <main>
+        <section class="product">
+            <div class="container">
+                <div class="product-top">
+                        <img id="hinh3" src="../image/1687970273_M0613OBER_M918_E01_ZHC.jpg" alt="">
+                    <span>
+                        <div class="title">
+                            <h1>TÚI NHỎ D-JOY LADY</h1>
+                            <p>Da bê in Plan de Paris màu be và đen</p>
+                            <p>Tham khảo : M0613OBER_M918</p>
+                            <hr>
+                            <div>
+                                <p>125.000.000 ₫</p>
+                            </div>
+                            <button>TÌM TRONG MỘT CỬA HÀNG</button>
+                        </div>
+                        <div class="mota">
+                            <div class="mota1">
+                                <button class="accordion1">SỰ MIÊU TẢ</button>
+                                <div class="panel1">
+                                    <p>Túi Lady D-Joy thể hiện tầm nhìn của Ngôi nhà về sự thanh lịch và vẻ đẹp với nét thẩm mỹ tinh giản mang tính biểu tượng của dòng Lady Dior. Được chế tác bằng da bê, chiếc túi có họa tiết Plan de Paris màu be và đen, lấy cảm hứng từ kho lưu trữ của House và tập trung quanh địa chỉ Avenue Montaigne lịch sử của Dior. Dây đeo DIOR bằng kim loại màu vàng nhạt tôn lên và làm nổi bật hình dáng. Với một dây đeo dạng xích có thể tháo rời và một dây đeo bằng da khác có thể điều chỉnh và tháo rời, chiếc túi Lady D-Joy nhỏ có thể được mang bằng tay, đeo qua vai hoặc đeo chéo như một người bạn đồng hành hàng ngày.</p>
+                                    <ol>
+                                        <li>Dây đeo chuỗi có thể tháo rời</li>
+                                        <li>Dây đeo vai bằng da có thể điều chỉnh và tháo rời</li>
+                                        <li>Có túi đựng bụi đi kèm</li>
+                                        <li>Sản xuất tại Ý</li>
+                                    </ol>
+                                </div>
+                            </div>
+                            <script>
+                                var acc = document.getElementsByClassName("accordion1");
+                                var i;
+                                
+                                for (i = 0; i < acc.length; i++) {
+                                  acc[i].addEventListener("click", function() {
+                                    this.classList.toggle("active");
+                                    var panel1 = this.nextElementSibling;
+                                    if (panel1.style.maxHeight) {
+                                      panel1.style.maxHeight = null;
+                                    } else {
+                                      panel1.style.maxHeight = panel1.scrollHeight + "px";
+                                    } 
+                                  });
+                                }
+                            </script>
+                            <hr>
+                            <div class="mota2">
+                                <button class="accordion">KÍCH THƯỚC & VỪA VẶN</button>
+                                <div class="panel">
+                                    <ol >
+                                        <li>Kích thước: 22 x 12 x 6 cm / 8,5 x 4,5 x 2,5 inch (Dài x Cao x Rộng)</li>
+                                        <li>Kích thước phù hợp để điện thoại, ví đựng thẻ và son môi</li>
+                                    </ol>
+                                </div>
+                            </div>
+                            <hr>
+                        </div>
+                        <script>
+                            var acc = document.getElementsByClassName("accordion");
+                            var i;
+                            
+                            for (i = 0; i < acc.length; i++) {
+                              acc[i].addEventListener("click", function() {
+                                this.classList.toggle("active");
+                                var panel = this.nextElementSibling;
+                                if (panel.style.maxHeight) {
+                                  panel.style.maxHeight = null;
+                                } else {
+                                  panel.style.maxHeight = panel.scrollHeight + "px";
+                                } 
+                              });
+                            }
+                        </script>
+                </div>
+                <div class="hinh">
+                    <img id="hinh" src="../image/1687970273_M0613OBER_M918_E03_GH.webp" alt="">
+                    <img class="hinhanh" src="../image/1687970273_M0613OBER_M918_E06_GH.jpg" alt="">
+                    <img class="hinhanh" id="hinh1" src="../image/1687970273_M0613OBER_M918_E07_GH.jpg" alt="">
+                    <img class="hinhanh" src="../image/1692384317_M0613OBER_M918_E08_GH.webp" alt="">
+                    <img class="hinhanh" id="hinh4" src="../image/1687970274_M0613OBER_M918_E10_GH.webp" alt="">
+                    <img id="hinh2" src="../image/1694515790_M0613OBER_M918_E12_GH_11zon.jpg" alt="">
+                </div>
+            </div>
+        </section>
+        <hr>
+    </main>
+    <hr />
+    <footer>
+        <div class="flex-container">
+            <div class="footer_item1">
+                <p  class="footer_item_p">HỖ TRỢ</p>
+                <ul>
+                    <li><p>Quý khách có thể liên hệ với chúng tôi qua <br> Hotline <a href="">+84 2838614107</a>,<a href="">Email</a>,hoặc <a href="">các <br> phương thức liên lạc khác</a></p></li>
+                    <li><a href="https://vn.louisvuitton.com/vie-vn/faq" class="footer_item_a">Câu hỏi thường gặp</a></li>
+                    <li><a href=""  class="footer_item_a">Chăm sóc sản phẩm</a></li>
+                    <li><a href="http://127.0.0.1:5500/product/map.html"  class="footer_item_a">Cửa hàng</a></li>
+                </ul>
+            </div>
+            <div class="footer_item">  
+                <p class="footer_item_p">DỊCH VỤ</p>
+                <ul>
+                    <li><a href=""  class="footer_item_a">Dịch vụ bảo dưỡng</a></li>
+                    <li><a href=""  class="footer_item_a">Dịch vụ cá nhân hóa</a></li>
+                    <li><a href=""  class="footer_item_a">Nghệ thuật tặng quà</a></li>
+                    <li><a href=""  class="footer_item_a">Tải ứng dụng của chúng tôi</a></li>
+                </ul>
+            </div>
+            <div class="footer_item" >
+                <p  class="footer_item_p">VỀ HELIOS DARKIN</p>
+                <ul>
+                    <li><a href=""  class="footer_item_a">Nghệ thuật & Văn hóa</a></li>
+                    <li><a href=""  class="footer_item_a">La Maison</a></li>
+                    <li><a href=""  class="footer_item_a">Phát triển bền vững</a></li>
+                    <li><a href=""  class="footer_item_a">Tin mới nhất</a></li>
+                    <li><a href=""  class="footer_item_a">Nghề nghiệp</a></li>
+                    <li><a href=""  class="footer_item_a">Foundation LHELIOS DARKIN</a></li>
+                    <li><a href=""  class="footer_item_a">Buổi trình diễn thời trang</a></li>
+                </ul>
+            </div>
+            <div class="footer_item2" >
+                <p  class="footer_item_p">KẾT NỐI VỚI CHÚNG TÔI</p>
+                <ul>
+                    <li><p><a href="">Đăng kí</a> để thông tin mới nhất về bộ <br> sưu tập, chiến dịch và video.</p></li>
+                    <li><a href=""  class="footer_item_a">Theo dõi chúng tôi</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr/>
+        <div class="footer_end">
+            <div class="footer_be1">
+                <img src="../image/tải xuống.png" alt="">
+                <a href="https://maps.app.goo.gl/8CGWGFbodkdwS5qZ7">Việt Nam</a>
+            </div >
+            <div class="footer_be2">
+                <p><strong>HELIOS DARKIN</strong></p>
+            </div>
+            <div class="footer_be">
+                Sơ đồ trang web
+            </div>
+            <div class="footer_be3">
+                Pháp lí & Quyền riêng tư
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

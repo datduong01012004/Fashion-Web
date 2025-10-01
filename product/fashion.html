@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/fashion.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <title>vn.heliosdarkin.com</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>HELIOS DARKIN</h1>
+        </div>
+        <div id="mySidenav" class="sidenav">
+            <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+            <a target="_blank" href="http://127.0.0.1:5500/product/sanphamgiay.html">Gifts</a>
+            <a href="#">New</a>
+            <a target="_blank" href="http://127.0.0.1:5500/product/sanphamtui.html">Bags</a>
+            <a target="_blank" href="http://127.0.0.1:5500/product/sanphamao.html">Women</a>
+            <a target="_blank" href="http://127.0.0.1:5500/product/men.html">Men</a>
+            <a href="">Service</a>
+            <a target="_blank" href="http://127.0.0.1:5500/product/login.html">Account</a>
+          </div>
+          <div class="menu">
+          <span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776; Menu</span>
+        </div>
+          <script>
+          function openNav() {
+            document.getElementById("mySidenav").style.width = "250px";
+          }
+          
+          function closeNav() {
+            document.getElementById("mySidenav").style.width = "0";
+          }
+          </script>
+    </header>
+    <main>
+        <div class="video">
+            <video autoplay loop muted>
+                <source type="video/mp4" src="../video/c6gS4RRcV8_HD.mp4">
+                <source type="video/webm" src="../video/c6gS4RRcV8_HD.mp4">
+            </video>
+        </div>
+        <button class="button3 button3">EXPLORE THE WINTER COLLECTION</button>
+        <div class="img">
+            <img src="../media/370192498_1563914420810659_8722072653862007102_n.jpg" alt="">
+        </div>
+        <div class="img1">
+            <img src="../media/Portrait-Gucci-FallWinter23-Collection-July23-017.webp" alt="">
+            <img src="../media/Portrait-Gucci-FallWinter23-Collection-July23-005-Sep23__1_.webp" alt="">
+        </div>
+        <button class="button button1">EXPLORE THE FALL COLLECTION</button>
+        <button class="button2 button2">EXPLORE THE COLLECTION</button>
+        </div>
+        <a target="_blank" href="http://127.0.0.1:5500/product/sanphamtui.html"class="hover-underline-animation">EXPLORE THE COLLECTION</a>
+        <div class="carousel-wrapper">
+            <div class="carousel">
+                <div class="carousel-cell">
+                    <img class="carousel-image" src="../media/image1.jpg">
+                </div>
+                <div class="carousel-cell">
+                    <img class="carousel-image" src="../media/image2.jpg">
+                </div>
+                <div class="carousel-cell">
+                    <img class="carousel-image" src="../media/image3.jpg">
+                </div>
+                <div class="carousel-cell">
+                    <img class="carousel-image" src="../media/image4.jpg">
+                </div>
+                <div class="carousel-cell">
+                    <img class="carousel-image" src="../media/image5.jpg">
+                </div>
+                <div class="carousel-cell">
+                    <img class="carousel-image" src="../media/image6.jpg">
+                </div>
+                <div class="carousel-cell">
+                    <img class="carousel-image" src="../media/image10.jpg">
+                </div>
+                <div class="carousel-cell">
+                    <img class="carousel-image" src="../media/image8.jpg">
+                </div>
+                <div class="carousel-cell">
+                    <img class="carousel-image" src="../media/image9.webp">
+                </div>
+            </div>
+        </div>
+    
+        <div class="carousel-buttons">
+            <p>
+            <button class="previous-button">Back</button>
+            <button class="next-button">Next</button>
+            </p>
+        </div>
+
+        <script>
+            let carousel = document.querySelector(".carousel");
+            let cellSize=carousel.offsetWidth;
+            let cellCount = 9;
+            let theta = 360 / cellCount;
+            let selectedIndex = 0;
+            let radius;
+
+            function rotateCarousel(){
+                let angle = theta * selectedIndex * -1;
+                radius = Math.round(cellSize / 2 / Math.tan(Math.PI / cellCount));
+                carousel.style.transform = 
+                "translateZ(" + - radius + "px) rotateY("+ 
+                angle + "deg)";
+            }
+
+            let prevButton = document.querySelector(".previous-button");
+
+            prevButton.addEventListener("click" , function() { 
+                selectedIndex--;
+                rotateCarousel();
+            });
+
+            let nextButton = document.querySelector(".next-button")
+            nextButton.addEventListener("click" , function() {
+                selectedIndex++;
+                rotateCarousel();
+            });
+        </script>     
+    </main>
+    <hr>
+    <footer>
+        <div class="flex-container">
+            <div class="footer_item1">
+                <p  class="footer_item_p">HỖ TRỢ</p>
+                <ul>
+                    <li><p>Quý khách có thể liên hệ với chúng tôi qua <br> Hotline <a href="">+84 2838614107</a>,<a href="">Email</a>,hoặc <a href="">các <br> phương thức liên lạc khác</a></p></li>
+                    <li><a href="https://vn.louisvuitton.com/vie-vn/faq" class="footer_item_a">Câu hỏi thường gặp</a></li>
+                    <li><a href=""  class="footer_item_a">Chăm sóc sản phẩm</a></li>
+                    <li><a href="http://127.0.0.1:5500/product/map.html"  class="footer_item_a">Cửa hàng</a></li>
+                </ul>
+            </div>
+            <div class="footer_item">  
+                <p class="footer_item_p">DỊCH VỤ</p>
+                <ul>
+                    <li><a href=""  class="footer_item_a">Dịch vụ bảo dưỡng</a></li>
+                    <li><a href=""  class="footer_item_a">Dịch vụ cá nhân hóa</a></li>
+                    <li><a href=""  class="footer_item_a">Nghệ thuật tặng quà</a></li>
+                    <li><a href=""  class="footer_item_a">Tải ứng dụng của chúng tôi</a></li>
+                </ul>
+            </div>
+            <div class="footer_item" >
+                <p  class="footer_item_p">VỀ HELIOS DARKIN</p>
+                <ul>
+                    <li><a href=""  class="footer_item_a">Nghệ thuật & Văn hóa</a></li>
+                    <li><a href=""  class="footer_item_a">La Maison</a></li>
+                    <li><a href=""  class="footer_item_a">Phát triển bền vững</a></li>
+                    <li><a href=""  class="footer_item_a">Tin mới nhất</a></li>
+                    <li><a href=""  class="footer_item_a">Nghề nghiệp</a></li>
+                    <li><a href=""  class="footer_item_a">Foundation HELIOS DARKIN</a></li>
+                    <li><a href=""  class="footer_item_a">Buổi trình diễn thời trang</a></li>
+                </ul>
+            </div>
+            <div class="footer_item2" >
+                <p  class="footer_item_p">KẾT NỐI VỚI CHÚNG TÔI</p>
+                <ul>
+                    <li><p><a href="">Đăng kí</a> để thông tin mới nhất về bộ <br> sưu tập, chiến dịch và video.</p></li>
+                    <li><a href=""  class="footer_item_a">Theo dõi chúng tôi</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr/>
+        <div class="footer_end">
+            <div class="footer_be1">
+                <a href="https://maps.app.goo.gl/8CGWGFbodkdwS5qZ7">Việt Nam</a>
+            </div >
+            <div class="footer_be2">
+                <p><strong>HELIOS DARKIN</strong></p>
+            </div>
+            <div class="footer_be">
+                Sơ đồ trang web
+            </div>
+            <div class="footer_be3">
+                Pháp lí & Quyền riêng tư
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
